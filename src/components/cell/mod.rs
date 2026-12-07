@@ -27,6 +27,5 @@ pub trait Cell: Clone + Component {
     fn coords(&self) -> &Self::Coordinates;
 
     /// Retrieves the coordinates of the neighbor cells
-    #[must_use]
     fn neighbor_coordinates(&self) -> impl ExactSizeIterator<Item = Self::Coordinates> + '_;
 }
